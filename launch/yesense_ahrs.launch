@@ -1,6 +1,6 @@
 <launch>
   <!-- IMU_TF is visualization ? -->
-  <arg name="is_visual" default="true"/>
+  <arg name="is_visual" default="false"/>
   <node pkg="yesense_imu" type="yesense_imu_node" name="yesense_imu_node" required="true" output = "screen" >
     <!-- 串口设备，可通过rules.d配置固定-->
     <param name="yesense_port"      type="string" value="/dev/wheeltec_IMU"/>
